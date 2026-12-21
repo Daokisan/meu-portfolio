@@ -955,7 +955,7 @@ h2 {
 
 .principle {
     display: flex;
-    align-items: flex-start;
+    align-items: center;    
     gap: 20px
 }
 
@@ -1244,7 +1244,7 @@ dialog::backdrop {
     background: var(--surface);
     border-bottom: 1px solid var(--line);
     font-size: 13px;
-    color: var(--muted)
+    color: var(--accent)
 }
 
 .close-button {

@@ -129,7 +129,7 @@
     return { ...project, gallery, coverImage: gallery[project.cover || 0], mobileImage: gallery[project.mobile], stack: project.stack || [], links: project.links || {} };
   });
   window.PortfolioData = {
-    profile: { portrait: 'assets/images/design/behance/daoki-avatar.png', behanceAvatar: 'assets/images/design/behance/daoki-avatar.png' },
+    profile: { portrait: 'assets/images/design/behance/daoki-avatar.jpg', behanceAvatar: 'assets/images/design/behance/daoki-avatar.jpg' },
     contact: {
       email: 'daokireserva@hotmail.com',
       whatsapp: 'https://wa.me/5548996129762?text=Ol%C3%A1%2C%20Daoki%21%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade%20ou%20projeto.',
