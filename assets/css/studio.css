@@ -1,5 +1,4 @@
-/* v9: an open canvas of organic linework, with two useful glass modules.
-   All dimensions are fluid; the art is decorative and never captures input. */
+
 .hero {
   width:100%;max-width:none;
   padding:clamp(25px,3.5vw,54px) max(var(--gutter),calc((100% - var(--max-width))/2)) 20px;
