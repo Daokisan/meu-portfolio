@@ -120,7 +120,40 @@
         // { file: 'mobile-catalog.webp', caption: 'Catálogo no celular', alt: 'Home' }
       ],
       imageSource: 'Capturas reais recuperadas do acervo da Atlas; não são mockups de interfaces fictícias.',
-      // links: { live: 'https://ideestore.com.br/' }
+      // links: { live: 'x' }
+    },
+    {
+      id: 'atlasautocenter',
+      title: 'Atlas Auto Center',
+      category: 'Vitrine de vendas para revendedoras de veículos',
+      status: 'Projeto Autoral',
+      role: 'Direção visual, comunicação e front-end',
+      summary: 'O seu estoque. A sua marca. Mais oportunidades.',
+      context: 'Vitrine digital personalizada e gestão de veículos para revendedoras de todos os portes',
+      solutions: [
+  'Vitrine online personalizada com a identidade visual da revendedora.',
+  'Gestão centralizada de estoque de carros e motos, com fichas técnicas, galerias e opcionais.',
+  'Busca inteligente com filtros avançados e contato direto com vendedores pelo WhatsApp.',
+  'Gerenciamento de ofertas, banners promocionais e veículos em destaque.',
+  'Painel administrativo para gestão de vendedores, contatos, vendas, comissões e indicadores de desempenho.'
+],
+      limitation: 'Projeto em desenvolvimento.',
+      color: '#d71920;',
+      mobile: 6,
+      cover: 5,
+      gallery: [
+        { file: 'Auto-Center-01.png', caption: 'Catálogo desktop', alt: 'Hospedagens cards home' },
+        { file: 'Auto-Center-02.png', caption: 'Catálogo desktop', alt: 'Cta da home' },
+        { file: 'Auto-Center-03.png', caption: 'Catálogo desktop', alt: 'Detalhes da Hospedagem' },
+        { file: 'Auto-Center-04.png', caption: 'Catálogo desktop', alt: 'Pagina comercial para parceiros' },
+        { file: 'Auto-Center-05.png', caption: 'Catálogo desktop', alt: 'Checkout' },
+        { file: 'desktop.png', caption: 'Vitrine desktop', alt: 'Página inicial Banner e formulário de buscas.' },
+        { file: 'mobile.png', caption: 'Vitrine no celular', alt: 'Página inicial real da Vitrine' },
+        { file: 'dashboard.png', caption: 'Dashboard', alt: 'Página de dashboard do sistema' },
+        // { file: 'mobile-catalog.webp', caption: 'Catálogo no celular', alt: 'Home' }
+      ],
+      imageSource: 'Capturas reais recuperadas do acervo da Atlas; não são mockups de interfaces fictícias.',
+      // links: { live: 'x' }
     }
   ];
 
