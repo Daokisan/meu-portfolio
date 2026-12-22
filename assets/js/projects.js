@@ -53,7 +53,7 @@
         'Navegação responsiva, menu lateral e alternância de tema.',
         'CTAs voltados ao contato e à exploração das soluções.'
       ],
-      limitation: 'As capturas correspondem à versão arquivada v2. A prévia hospedada possui acesso restrito.',
+      limitation: 'Site públicado e em funcionamento.',
       stack: ['HTML5', 'CSS3', 'JavaScript'],
       color: '#26352a',
       mobile: 1,
@@ -62,7 +62,7 @@
         { file: 'mobile.webp', caption: 'Experiência mobile', alt: 'Site Atlas na versão para celular' },
         { file: 'menu.webp', caption: 'Menu lateral', alt: 'Menu lateral aberto sobre o site Atlas' }
       ],
-      links: { preview: 'https://atlas-solucoes-web.grassybeach5.chatgpt.site', social: 'https://www.instagram.com/atlassolucoesweb/' }
+      links: { live: 'https://atlassolucoesweb.com.br/', social: 'https://www.instagram.com/atlassolucoesweb/' }
     },
     {
       id: 'idee',
@@ -89,6 +89,38 @@
       ],
       imageSource: 'Capturas reais recuperadas do acervo da Atlas; não são mockups de interfaces fictícias.',
       links: { live: 'https://ideestore.com.br/' }
+    },
+    {
+      id: 'viajesc',
+      title: 'ViajeSC',
+      category: 'Portal de Turismo',
+      status: 'Projeto Autoral',
+      role: 'Direção visual, comunicação e front-end',
+      summary: 'Descubra destinos, encontre hospedagens, lazer gastronomia e prepare seu roteiro de viagem.',
+      context: 'Um marketplace turístico em desenvolvimento, pensado para valorizar cidades e conectar viajantes aos estabelecimentos locais.',
+      solutions: [
+        'Hospedagens com integrações com Airbnb, Booking e Google Maps.',
+        'Cadastro facilitado de estabelecimentos, pontos turísticos e atividades.',
+        'Monte seu roteiro, junte hospedagens, passeios e restaurantes em um só lugar.',
+        'Pagamento dentro da plataforma, com checkout seguro e integração com gateways de pagamento.',
+        'Painel administrativo para gestão de usuários, estabelecimentos e reservas.'
+      ],
+      limitation: 'Projeto em desenvolvimento.',
+      color: '#4a43c4',
+      mobile: 2,
+      gallery: [
+        { file: 'desktop.webp', caption: 'Vitrine desktop', alt: 'Página inicial Banner e formulário de buscas.' },
+        { file: 'catalog2.webp', caption: 'Catálogo desktop', alt: 'Galeria Pagina inicial' },
+        { file: 'mobile.webp', caption: 'Vitrine no celular', alt: 'Página inicial real da Idee Store no celular' },
+        { file: 'catalog.webp', caption: 'Catálogo desktop', alt: 'Hospedagens cards home' },
+        { file: 'catalog3.webp', caption: 'Catálogo desktop', alt: 'Cta da home' },
+        { file: 'catalog4.webp', caption: 'Catálogo desktop', alt: 'Detalhes da Hospedagem' },
+        { file: 'catalog5.webp', caption: 'Catálogo desktop', alt: 'Pagina comercial para parceiros' },
+        { file: 'catalog6.webp', caption: 'Catálogo desktop', alt: 'Checkout' },
+        // { file: 'mobile-catalog.webp', caption: 'Catálogo no celular', alt: 'Home' }
+      ],
+      imageSource: 'Capturas reais recuperadas do acervo da Atlas; não são mockups de interfaces fictícias.',
+      // links: { live: 'https://ideestore.com.br/' }
     }
   ];
 
@@ -99,7 +131,7 @@
       title: 'Orizon Imobiliária', category: 'Estudo de social media',
       url: 'https://www.behance.net/gallery/258655737/Imobiliaria-Social-Midia-Design',
       artworks: [
-        { image: 'orizon-investimento.webp', title: 'Invista onde o futuro valoriza', alt: 'Arte Orizon: casa em uma composição azul e branca com chamada sobre investimento' },
+        { image: 'orizon-alto-padrao.png', title: 'Invista onde o futuro valoriza', alt: 'Arte Orizon: casa em uma composição azul e branca com chamada sobre investimento' },
         { image: 'orizon-historia.webp', title: 'Sua história começa aqui', alt: 'Arte Orizon: família em uma casa, com composição fotográfica e contorno azul' }
       ]
     },
@@ -115,8 +147,8 @@
       title: 'BAD HABIT', category: 'Social media',
       url: 'https://www.behance.net/gallery/257935977/Hamburgueria-BAD-HABIT-Social-Media-Design',
       artworks: [
-        { image: 'badhabit-combo.webp', title: 'Combo BAD HABIT', alt: 'Arte BAD HABIT: combo de hambúrguer, fritas e refrigerante sobre ondas orgânicas vinho e branco' },
-        { image: 'badhabit-dracula.webp', title: 'Amor à primeira mordida', alt: 'Arte BAD HABIT de Halloween: Drácula comendo um anel de cebola, em composição cinematográfica' }
+        { image: 'Delivery.png', title: 'Combo BAD HABIT', alt: 'Arte BAD HABIT: combo de hambúrguer, fritas e refrigerante sobre ondas orgânicas vinho e branco' },
+        { image: 'Ghostface.png', title: 'Amor à primeira mordida', alt: 'Arte BAD HABIT de Halloween: Drácula comendo um anel de cebola, em composição cinematográfica' }
       ]
     }
   ];
