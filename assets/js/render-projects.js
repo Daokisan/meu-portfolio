@@ -55,10 +55,10 @@
     else if (project.links.preview) actions.append(externalLink(project.links.preview, 'Ver prévia', 'button project-external'));
     bottom.append(actions);
     content.append(meta, title, summary);
-    if (project.role) content.append(el('p','project-role',project.role));
+    if (project.role) content.append(el('p', 'project-role', project.role));
     if (project.stack?.length) {
-      const stack = el('div','card-stack');
-      project.stack.forEach(name => stack.append(el('span','',name)));
+      const stack = el('div', 'card-stack');
+      project.stack.forEach(name => stack.append(el('span', '', name)));
       content.append(stack);
     }
     content.append(bottom);
@@ -71,29 +71,29 @@
   if (profile.behanceAvatar) avatar.src = profile.behanceAvatar;
   else avatar.hidden = true;
   for (const work of behanceProjects) {
-    const group = el('article','design-work');
-    const header = el('div','design-info');
+    const group = el('article', 'design-work');
+    const header = el('div', 'design-info');
     const title = externalLink(work.url, work.title, 'design-project-link');
-    title.setAttribute('aria-label','Ver projeto ' + work.title + ' no Behance');
-    header.append(title,el('span','',work.category));
-    const pair = el('div','design-pair');
+    title.setAttribute('aria-label', 'Ver projeto ' + work.title + ' no Behance');
+    header.append(title, el('span', '', work.category));
+    const pair = el('div', 'design-pair');
     for (const art of work.artworks || []) {
       const base = 'assets/images/design/behance/';
       const src = base + art.image;
       const preview = base + art.image.replace(/\.webp$/, '-thumb.webp');
-      const media = el('button','design-preview');
+      const media = el('button', 'design-preview');
       media.type = 'button';
-      media.setAttribute('aria-label','Ampliar: ' + art.title);
+      media.setAttribute('aria-label', 'Ampliar: ' + art.title);
       const image = img(preview, art.alt);
       image.width = 540; image.height = 675;
       media.append(image);
-      media.append(el('span','design-zoom','Ampliar'));
+      media.append(el('span', 'design-zoom', 'Ampliar'));
       media.addEventListener('click', () => window.CaseGallery.openArtwork(
         { src, alt: art.alt, caption: work.title + ' · ' + art.title, url: work.url }, media));
       pair.append(media);
     }
-    group.append(header,pair);
+    group.append(header, pair);
     visuals.append(group);
   }
-  document.querySelectorAll('[data-behance-link]').forEach(link => link.href=contact.behance);
+  document.querySelectorAll('[data-behance-link]').forEach(link => link.href = contact.behance);
 })();
